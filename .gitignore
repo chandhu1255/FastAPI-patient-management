@@ -1,0 +1,9 @@
+# file compiled
+__pycache__/
+*.pyc
+# virtual environment
+myvenv/
+
+#Data
+patients.json
+
